@@ -7,7 +7,7 @@ summary: Antes de que puedas abrir un caso de soporte con el soporte técnico de
 = Regístrate en el soporte técnico de NetApp
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -55,7 +55,7 @@ Al seleccionar esta opción, se abre la NetApp Console en una nueva pestaña del
 La página *Recursos* debería mostrar que tu cuenta está registrada para soporte.
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["Una captura de pantalla en la que se ve el número de serie de una cuenta, una casilla de verificación verde y el texto Registrado para soporte."]
+image:screenshot-support-registration.png["Una captura de pantalla en la que se ve el número de serie de una cuenta, una casilla de verificación verde y el texto Registrado para soporte."]
 
 +
 Ten en cuenta que otros usuarios de NetApp Console no verán este mismo estado de registro de soporte si no han asociado una cuenta de NetApp Support Site con su inicio de sesión en NetApp Console. Sin embargo, eso no significa que tu cuenta de NetApp no esté registrada para soporte. Mientras al menos un usuario de la cuenta haya seguido estos pasos, entonces tu cuenta ya está registrada.
@@ -93,7 +93,7 @@ Al seleccionar esta opción, se abre la NetApp Console en una nueva pestaña del
 
 . Busca el número de serie de tu ID de cuenta en la página de Recursos de asistencia.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["Una captura de pantalla del menú Ayuda donde Soporte es la primera opción de la lista"]
+image:screenshot-serial-number.png["Una captura de pantalla del menú Ayuda donde Soporte es la primera opción de la lista"]
 
 . Accede a https://register.netapp.com["NetApp sitio de registro de soporte"^] y selecciona *I am not a registered NetApp Customer*.
 . Rellena los campos obligatorios (los que tienen un asterisco rojo).

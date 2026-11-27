@@ -7,7 +7,7 @@ summary: 'NetApp ofrece soporte para Workload Factory y sus servicios en la nube
 = Obtén ayuda con FSx for ONTAP para NetApp Workload Factory
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Los archivos adjuntos tienen un límite de 25 MB por archivo. Se admiten las sig
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["Una captura de pantalla del formulario «Crear un caso» que te permite crear un caso con el soporte de NetApp."]
+image:screenshot-create-case.png["Una captura de pantalla del formulario «Crear un caso» que te permite crear un caso con el soporte de NetApp."]
 
 
 
@@ -141,19 +141,19 @@ La página *Gestión de casos* muestra los casos abiertos relacionados con la cu
 ** En *Casos de la organización*, selecciona *Ver* para ver todos los casos asociados con tu empresa.
 ** Modifica el intervalo de fechas eligiendo un intervalo exacto o seleccionando otro periodo de tiempo.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["Una captura de pantalla de la opción situada encima de la tabla en la página «Gestión de casos» que te permite elegir un intervalo de fechas exacto o los últimos 7 días, 30 días o 3 meses."]
+image:screenshot-case-management-date-range.png["Una captura de pantalla de la opción situada encima de la tabla en la página «Gestión de casos» que te permite elegir un intervalo de fechas exacto o los últimos 7 días, 30 días o 3 meses."]
 
 ** Filtra el contenido de las columnas.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["Una captura de pantalla de la opción de filtro en la columna Estado que te permite filtrar los casos que coincidan con un estado específico, como Activo o Cerrado."]
+image:screenshot-case-management-filter.png["Una captura de pantalla de la opción de filtro en la columna Estado que te permite filtrar los casos que coincidan con un estado específico, como Activo o Cerrado."]
 
-** Cambia las columnas que aparecen en la tabla seleccionando image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["El icono con el signo «+» que aparece en la tabla"] y luego elige las columnas que te gustaría mostrar.
+** Cambia las columnas que aparecen en la tabla seleccionando image:icon-table-columns.png["El icono con el signo «+» que aparece en la tabla"] y luego elige las columnas que te gustaría mostrar.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["Una captura de pantalla en la que se muestran las columnas que puedes mostrar en la tabla."]
+image:screenshot-case-management-columns.png["Una captura de pantalla en la que se muestran las columnas que puedes mostrar en la tabla."]
 
 
 
-. Gestiona un caso existente seleccionando image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["Un icono con tres puntos que aparece en la última columna de la tabla"] y eligiendo una de las opciones disponibles:
+. Gestiona un caso existente seleccionando image:icon-table-action.png["Un icono con tres puntos que aparece en la última columna de la tabla"] y eligiendo una de las opciones disponibles:
 +
 ** *Ver caso*: Ver todos los detalles sobre un caso específico.
 ** *Actualizar notas del caso*: Facilita más detalles sobre tu problema o selecciona *Subir archivos* para adjuntar hasta un máximo de cinco archivos.
@@ -164,6 +164,6 @@ Los archivos adjuntos tienen un límite de 25 MB por archivo. Se admiten las sig
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["Una captura de pantalla que muestra las acciones que puedes realizar después de seleccionar el menú en la última columna de la tabla."]
+image:screenshot-case-management-actions.png["Una captura de pantalla que muestra las acciones que puedes realizar después de seleccionar el menú en la última columna de la tabla."]
 
 
